@@ -1,144 +1,180 @@
-🚀 Career Roadmap AI
+---
 
-O Career Roadmap AI é uma aplicação web desenvolvida como projeto acadêmico com o objetivo de ajudar usuários a planejar suas carreiras utilizando inteligência artificial.
+# 🧠 Contexto do Projeto
 
-O sistema analisa interesses, habilidades e objetivos profissionais para gerar um roadmap de aprendizado, indicando tecnologias, habilidades e etapas necessárias para alcançar uma carreira desejada.
+## 📍 Problema
 
-🎓 Sobre o Projeto
+Atualmente, existe um grande volume de conteúdos disponíveis na internet voltados para aprendizado, principalmente na área de tecnologia. No entanto, esse excesso de informação gera dificuldade para estudantes e profissionais que não sabem por onde começar, quais habilidades priorizar ou como estruturar seu aprendizado.
 
-Este projeto foi desenvolvido como trabalho acadêmico da disciplina de Engenharia de Software.
+Além disso, muitos usuários enfrentam dificuldades para manter consistência nos estudos e conciliar aprendizado com outras atividades, como trabalho e faculdade.
 
-O objetivo é aplicar conceitos importantes da área, como:
+---
 
-organização de projetos
+## 🎯 Objetivo do Projeto
 
-arquitetura de software
+O objetivo geral é desenvolver um sistema que auxilie usuários no planejamento de suas carreiras.
 
-desenvolvimento web
+### Objetivos específicos:
 
-trabalho em equipe utilizando controle de versão
+* Organizar o aprendizado em etapas estruturadas
+* Recomendar conteúdos relevantes
+* Facilitar a escolha de carreira
+* Melhorar a eficiência dos estudos
 
-🧠 Tecnologias Utilizadas
-Backend
+---
 
-Python
+## 💡 Justificativa
 
-Flask
+A crescente demanda por profissionais qualificados na área de tecnologia evidencia a necessidade de ferramentas que auxiliem no planejamento de carreira.
 
-Frontend
+Muitos usuários consomem conteúdo de forma desorganizada, o que resulta em perda de tempo, desmotivação e dificuldade de evolução.
 
-HTML
+---
 
-CSS
+## 👥 Público-Alvo
 
-JavaScript
+* Estudantes iniciantes
+* Profissionais em transição de carreira
+* Universitários
+* Pessoas que desejam organizar seus estudos
 
-Banco de Dados
+---
 
-MySQL
+# 🔍 Processo de Product Discovery
 
-Ferramentas
+## 📊 Matriz CSD
 
-Git
+**Certezas**
 
-GitHub
+* Existe excesso de conteúdo disponível
+* Usuários têm dificuldade em se organizar
 
-WampServer (ambiente local)
+**Suposições**
 
-📁 Estrutura do Projeto
+* Um roadmap estruturado melhora o aprendizado
 
-career-roadmap-ai
+**Dúvidas**
 
-├── backend
-│ ├── app
-│ │ ├── database
-│ │ ├── models
-│ │ ├── routes
-│ │ ├── services
-│ │ ├── utils
-│ │ └── init.py
-│ │
-│ ├── config.py
-│ ├── run.py
-│ └── requirements.txt
-│
-├── docs
-│ ├── architecture.md
-│ ├── database.md
-│ └── requirements.md
-│
-├── frontend
-│ ├── assets
-│ ├── css
-│ │ └── style.css
-│ ├── js
-│ │ └── app.js
-│ └── pages
-│ └── index.html
-│
-├── .gitignore
-├── LICENSE
-└── README.md
+* Qual formato de roadmap é mais eficiente
+* Nível ideal de personalização
 
-⚙️ Como Executar o Projeto
-1️⃣ Clonar o repositório
+---
 
-git clone https://github.com/lgnoacco/career-roadmap-ai.git
+## 🧩 Stakeholders
 
-cd career-roadmap-ai
+* Usuários
+* Instituições de ensino
+* Plataformas educacionais
+* Desenvolvedores
 
-2️⃣ Criar ambiente virtual
+---
 
-python -m venv .venv
+## 👤 Personas
 
-3️⃣ Ativar ambiente virtual
+### 👩‍💼 Juliana (Transição de carreira)
 
-Windows
+Juliana tem 32 anos, trabalha em período integral e deseja migrar para a área de tecnologia. Possui pouco tempo disponível para estudar e enfrenta dificuldades em manter consistência.
 
-.venv\Scripts\activate
+---
 
-Linux / Mac
+### 👨‍🎓 Paulo (Iniciante)
 
-source .venv/bin/activate
+Paulo está começando na área de tecnologia e não sabe por onde iniciar seus estudos.
 
-4️⃣ Instalar dependências
+---
 
-pip install -r backend/requirements.txt
+### 👨‍💻 Arthur (Intermediário)
 
-5️⃣ Executar o servidor
+Arthur já possui conhecimento básico, mas enfrenta dificuldades para organizar seu aprendizado e evoluir.
 
-python backend/run.py
+---
 
-O servidor será iniciado em:
+# 🎨 Processo de Product Design
 
-http://127.0.0.1:5000
+## 📌 Histórias de Usuário
 
-📚 Documentação
+* Eu como usuário, preciso de um roadmap, para saber o que estudar
+* Eu como usuário, preciso de recomendações, para aprender melhor
+* Eu como Juliana, preciso de um plano flexível, para estudar mesmo com pouco tempo
+* Eu como Paulo, preciso entender as áreas da tecnologia, para escolher carreira
+* Eu como Arthur, preciso acompanhar meu progresso, para evoluir
+* Eu como usuário, preciso organizar meus estudos, para manter consistência
 
-A pasta docs contém a documentação do projeto:
+---
 
-architecture.md → Arquitetura do sistema
+## 💎 Proposta de Valor
 
-database.md → Estrutura do banco de dados
+O sistema oferece:
 
-requirements.md → Requisitos do sistema
+* Direcionamento de carreira
+* Organização do aprendizado
+* Redução da confusão
+* Evolução estruturada
 
-👥 Equipe
+---
 
-Projeto desenvolvido para a disciplina de Engenharia de Software.
+# 🖥️ Projeto de Interface
 
-Integrantes do grupo:
+## 🔄 Fluxo do Usuário
 
-Luis Guilherme Noacco
+O fluxo do usuário representa a navegação dentro do sistema, desde o acesso inicial até a conclusão das etapas do roadmap.
 
-Diego Albergaria
+<p align="center">
+  <img src="frontend/assets/excalidraw.png" alt="Fluxo do Usuário" width="600"/>
+</p>
 
-Eduardo Dias
+---
 
-Breno Guerra
+## 📐 Wireframes
 
-Luiz Gustavo
+Os wireframes representam a estrutura das telas principais do sistema.
 
-📄 Licença
+<p align="center">
+  <img src="frontend/assets/wireframes.png" alt="Wireframes" width="600"/>
+</p>
 
-Este projeto está licenciado sob a MIT License.
+---
+
+## 🧪 Protótipo Interativo
+
+Acesse o protótipo:
+
+https://marvelapp.com/project/7464844
+
+---
+
+# ⚙️ Metodologia
+
+## 🛠️ Ferramentas
+
+* Visual Studio Code
+* Git e GitHub
+* Figma / Marvel
+* MySQL
+* Excalidraw
+
+---
+
+## 👥 Organização da Equipe
+
+O grupo utilizou práticas baseadas no Scrum, com divisão de tarefas entre os membros e acompanhamento contínuo do progresso.
+
+---
+
+## 📋 Kanban
+
+Foi utilizado o método Kanban para organização das tarefas, divididas em:
+
+* A Fazer
+* Em Progresso
+* Concluído
+
+---
+
+# 📚 Referências
+
+* https://figma.com
+* https://marvelapp.com
+* https://github.com
+
+---
