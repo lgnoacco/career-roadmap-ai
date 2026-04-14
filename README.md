@@ -119,9 +119,13 @@ O sistema oferece:
 
 O fluxo do usuário representa a navegação dentro do sistema, desde o acesso inicial até a conclusão das etapas do roadmap.
 
+<<<<<<< HEAD
 <p align="center">
   <img src="frontend/assets/excalidraw.png" alt="Fluxo do Usuário" width="600"/>
 </p>
+=======
+(Adicionar imagem do Excalidraw)
+>>>>>>> 96ecd438434627ac873fd3eb8779913f572d1013
 
 ---
 
@@ -129,9 +133,13 @@ O fluxo do usuário representa a navegação dentro do sistema, desde o acesso i
 
 Os wireframes representam a estrutura das telas principais do sistema.
 
+<<<<<<< HEAD
 <p align="center">
   <img src="frontend/assets/wireframes.png" alt="Wireframes" width="600"/>
 </p>
+=======
+(Adicionar imagem dos wireframes)
+>>>>>>> 96ecd438434627ac873fd3eb8779913f572d1013
 
 ---
 
